@@ -1,0 +1,12 @@
+RAG FLOWS Quick Verification Sample
+
+Aurora Labs is an AI research startup founded in 2024 in Bengaluru, India by Dr. Maya Patel (Chief Technology Officer) and David Chen (VP of Engineering).
+
+Aurora Labs builds two core products:
+1. PulseIndex: A fast knowledge graph engine powered by Python, FastAPI, NetworkX, and nomic-embed-text embeddings (768 dimensions).
+2. NovaDesk: An internal support copilot built on RAG FLOWS that answers employee questions using local Ollama models such as qwen3.5:2b.
+
+Key 2026 Metrics:
+- PulseIndex reduced average document search latency from 420 ms to 95 ms.
+- NovaDesk achieved 93% answer accuracy across 1,200 internal engineering tickets.
+- In June 2026, Aurora Labs partnered with OrbitBank in Zurich to deploy NovaDesk for automated compliance policy lookup.
